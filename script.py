@@ -36,5 +36,33 @@ while running:
     money -= 20
     temp_money = 20
     print("You lost ${temp_money} and you have ${money} remaining")
+
+
+
+  person3 = input("What is the third item your mom asked you to get on the list?")
+
+  if person3 == "Pub subs":
+    money -= 10
+    correct_items +=1
+    print("Good job that is the right item you need to get")
+    temp_groc.append(person3)
+  else:
+    money -= 20
+    temp_money = 20 
+    print("You lost ${temp_money} and you have ${money} remaining")
+
+
+
+  person4 = input("What is the fourth item your mom asked you to get on the list?")
+
+if person4 == "Chicken soup"
+  money -= 10
+  correct_items += 1
+  print("Good job that is the right item you need to get")
+else:
+  money -= 20
+  temp_money = 20
+  print("You lost 
+
   
   

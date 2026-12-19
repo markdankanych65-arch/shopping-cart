@@ -5,5 +5,14 @@ print("If you dont bring the right items home, you lose your money and the game,
 my_grocerystore = ["Bread", "Cheese", "Pub subs", "Chicken Soup", "Ready mac n Cheese", "Sparkling Ice", "Apples", "French Fries", "Burger Meat," "Dorito Dynamites", "Takis"]
 
 person = input("What is the first item your mom asked you to get on the list?")
+while: 
+  if person in(input): "Bread"
+     print("Good job that is the right item you need to get")
+  elif person in(input): "Cheese"
+    print("You lost 10$ and you have 90$ remaining")
 
-if person 
+person = input("What is the second item your mom asked you to get on the list?")
+while: 
+  if person in(input):
+    
+  
